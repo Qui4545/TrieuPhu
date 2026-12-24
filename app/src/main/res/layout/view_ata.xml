@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300dp"
+    android:layout_height="500dp"
+    android:background="@color/purple_200"
+    android:layout_gravity="center">
+    <Button
+        android:id="@+id/close"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:layout_marginEnd="35dp"
+        android:layout_marginTop="10dp"
+        android:background="@color/colorOrange"
+        android:text="Đóng"
+        android:gravity="center"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/note" />
+    <TextView
+        android:id="@+id/cotA"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/audience_answer"
+        app:layout_constraintBottom_toTopOf="@id/A"
+        app:layout_constraintEnd_toStartOf="@id/cotB"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/A"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="@color/blue"
+        android:gravity="center"
+        android:fontFamily="@font/rowdies_bold"
+        android:text="A"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/cotA"
+        app:layout_constraintStart_toStartOf="@id/cotA" />
+
+    <TextView
+        android:id="@+id/cotB"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/audience_answer"
+        app:layout_constraintBottom_toTopOf="@id/B"
+        app:layout_constraintEnd_toStartOf="@id/cotC"
+        app:layout_constraintStart_toEndOf="@id/cotA" />
+
+    <TextView
+        android:id="@+id/B"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="@color/blue"
+        android:gravity="center"
+        android:fontFamily="@font/rowdies_bold"
+        android:text="B"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/cotB"
+        app:layout_constraintStart_toStartOf="@id/cotB" />
+
+    <TextView
+        android:id="@+id/cotC"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/audience_answer"
+        app:layout_constraintBottom_toTopOf="@id/C"
+        app:layout_constraintEnd_toStartOf="@id/cotD"
+        app:layout_constraintStart_toEndOf="@id/cotB" />
+
+    <TextView
+        android:id="@+id/C"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="@color/blue"
+        android:gravity="center"
+        android:fontFamily="@font/rowdies_bold"
+        android:text="C"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/cotC"
+        app:layout_constraintStart_toStartOf="@id/cotC" />
+
+    <TextView
+        android:id="@+id/cotD"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="20dp"
+        android:background="@drawable/audience_answer"
+        app:layout_constraintBottom_toTopOf="@id/D"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/cotC" />
+
+    <TextView
+        android:id="@+id/D"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="@color/blue"
+        android:gravity="center"
+        android:fontFamily="@font/rowdies_bold"
+        android:text="D"
+        android:textSize="30sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/cotD"
+        app:layout_constraintStart_toStartOf="@id/cotD" />
+
+    <TextView
+        android:id="@+id/ptD"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@color/tim"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@id/cotD"
+        app:layout_constraintEnd_toEndOf="@id/cotD"
+        app:layout_constraintStart_toStartOf="@id/cotD" />
+
+    <TextView
+        android:id="@+id/ptA"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@color/tim"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@id/cotA"
+        app:layout_constraintEnd_toEndOf="@id/cotA"
+        app:layout_constraintStart_toStartOf="@id/cotA" />
+
+    <TextView
+        android:id="@+id/ptC"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@color/tim"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@id/cotC"
+        app:layout_constraintEnd_toEndOf="@id/cotC"
+        app:layout_constraintStart_toStartOf="@id/cotC" />
+
+    <TextView
+        android:id="@+id/ptB"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="5dp"
+        android:background="@color/tim"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@id/cotB"
+        app:layout_constraintEnd_toEndOf="@id/cotB"
+        app:layout_constraintStart_toStartOf="@id/cotB" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="7dp"
+        android:background="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/cotA" />
+    <TextView
+        android:id="@+id/note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="5dp"
+        android:text="Số liệu mang tính chất tham khảo,\nkhông phải luôn đúng"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
