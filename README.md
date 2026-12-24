@@ -72,10 +72,10 @@ app/src/main/java/com/quyln/trieuphu/
 ```
 ## Demo
 
-![TrieuPhu gameplay demo](demo/demo.gif)
+<img src="demo/demo.gif" width="260" alt="TrieuPhu gameplay demo" />
 
 ## Screenshots
 
 | Home | History | Settings |
 | :---: | :---: | :---: |
-| <img src="demo/home.png" width="240" alt="Home screen" /> | <img src="demo/history.png" width="240" alt="History screen" /> | <img src="demo/settings.png" width="240" alt="Settings screen" /> |
+| <img src="demo/home.png" width="180" alt="Home screen" /> | <img src="demo/history.png" width="180" alt="History screen" /> | <img src="demo/settings.png" width="180" alt="Settings screen" /> |
