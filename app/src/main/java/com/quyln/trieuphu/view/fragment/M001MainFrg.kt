@@ -5,6 +5,7 @@ import android.view.View
 import com.quyln.trieuphu.repository.MediaManager.Companion.instance
 import com.quyln.trieuphu.R
 import com.quyln.trieuphu.databinding.FrgM001MainBinding
+import com.quyln.trieuphu.repository.CommonUtils
 import com.quyln.trieuphu.view.dialog.HistoryDialog
 import com.quyln.trieuphu.view.MainAct
 import com.quyln.trieuphu.view.base.BaseFragment
@@ -45,6 +46,7 @@ class M001MainFrg : BaseFragment<M001MainViewModel, FrgM001MainBinding>() {
 
     override fun clickView(v: View?) {
         if (v?.id == R.id.iv_play) {
+            CommonUtils.instance!!.setGameInProgress(false)
             instance!!.stopBG()
             val act = mContext as MainAct?
             getParentFragmentManager().setFragmentResult("toRetry", Bundle.EMPTY)
