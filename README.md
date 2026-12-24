@@ -70,3 +70,12 @@ app/src/main/java/com/quyln/trieuphu/
 │   └── MainAct         # Activity chính
 └── viewmodel/          # BaseVM, CommonVM, M001MainViewModel, MainViewModel
 ```
+## Demo
+
+![TrieuPhu gameplay demo](demo/demo.gif)
+
+## Screenshots
+
+| Home | History | Settings |
+| :---: | :---: | :---: |
+| <img src="demo/home.png" width="240" alt="Home screen" /> | <img src="demo/history.png" width="240" alt="History screen" /> | <img src="demo/settings.png" width="240" alt="Settings screen" /> |
