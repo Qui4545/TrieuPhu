@@ -18,7 +18,7 @@
   - Hiệu ứng đáp án đúng / sai.
   - Nhạc nền và âm thanh hiệu ứng được `MediaManager` quản lý.
 - **Quyền trợ giúp** (mỗi quyền chỉ dùng 1 lần mỗi ván, biểu tượng chuyển sang trạng thái đã dùng cho các câu còn lại):
-  - *50:50* – ẩn (`GONE`) ngẫu nhiên 2 đáp án sai.
+  - *50:50* – ẩn (`text`) ngẫu nhiên 2 đáp án sai.
   - *Hỏi ý kiến khán giả* (`AtaDialog`) – biểu đồ xác suất sinh động, tỉ lệ do `RandomAnswer` sinh ra.
 - **Kết thúc ván chơi:** Trả lời sai hoặc hết giờ thì hiện dialog **Game Over**; trả lời đúng câu thứ 15 thì hiện dialog **Chiến thắng**.
 - **Lưu và tiếp tục ván chơi:** Nhớ câu hiện tại, thời gian còn lại và các trợ giúp đã dùng (lưu bằng `SharedPreferences`), cho phép thoát ra và tiếp tục ván đang dở.
